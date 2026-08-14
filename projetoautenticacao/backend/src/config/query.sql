@@ -1,0 +1,15 @@
+CREATE DATABASE web_store_db;
+
+USE web_store_db;
+
+CREATE TABLE users (
+    user_id INT AUTO_INCREMENT PRIMARY KEY,
+    user_name VARCHAR(180) NOT NULL,
+    user_email VARCHAR(180) NOT NULL UNIQUE,
+    user_password VARCHAR(300) NOT NULL,
+    user_phone VARCHAR(20),
+    user_status BOOLEAN DEFAULT TRUE,
+    user_createdA TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    user_updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+
+);
